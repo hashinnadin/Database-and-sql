@@ -86,7 +86,6 @@ func GetUser(c *gin.Context) {
 	}
 	c.JSON(200, user)
 }
-f
 
 func UpdateUser(c *gin.Context) {
 	id := c.Param("id")
